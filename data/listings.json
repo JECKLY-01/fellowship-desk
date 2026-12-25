@@ -1,0 +1,140 @@
+{
+  "$schema": "./listings.schema.json",
+  "schemaVersion": "1.0",
+  "listings": [
+    {
+      "id": "acspr-research-fellowship-2027",
+      "isPlaceholder": false,
+      "type": "fellowship",
+      "title": "ACSPR Research & Innovation Fellowship, 2027 Cohort",
+      "organisation": "African Centre for Social and Population Research",
+      "officialUrl": "https://acspr.org/news/call-for-applications-acspr-research-innovation-fellowship-programme-2027-cohort",
+      "deadline": {
+        "status": "fixed",
+        "date": "2027-01-31"
+      },
+      "eligibility": {
+        "levels": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "fields": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "countries": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "skills": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "otherRequirements": [
+          "The African Centre for Social and Population Research (ACSPR) invites emerging African researchers, postgraduate students, recent graduates, early-career professionals, research assistants, academics, data analysts, M&E professionals and practitioners with a strong interest in research to apply.",
+          "Applications are open to eligible emerging researchers and professionals from across Africa who are committed to strengthening their research, analytical, scientific writing and publication skills."
+        ],
+        "allRequirementsRecorded": false
+      },
+      "applicationFee": "none",
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "arua-early-career-fellowship-2027",
+      "isPlaceholder": false,
+      "type": "fellowship",
+      "title": "ARUA Early Career Research Fellowship (third cohort)",
+      "organisation": "African Research Universities Alliance",
+      "officialUrl": "https://arua.org/early-career-research-fellowships",
+      "deadline": {
+        "status": "fixed",
+        "date": "2027-02-15"
+      },
+      "eligibility": {
+        "levels": {
+          "status": "restricted",
+          "values": [
+            "phd"
+          ],
+          "sourceText": "Applicants must be African nationals, hold a PhD in a relevant discipline and be 35 years or younger at the time of application, except where an age-limit exemption is granted under section 4 (b)."
+        },
+        "fields": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "countries": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "skills": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "otherRequirements": [
+          "Applicants must be African nationals, hold a PhD in a relevant discipline and be 35 years or younger at the time of application, except where an age-limit exemption is granted under section 4 (b)."
+        ],
+        "allRequirementsRecorded": false
+      },
+      "applicationFee": "unknown",
+      "lastVerified": "2026-12-25"
+    },
+    {
+      "id": "cega-fellowship-2027-2028",
+      "isPlaceholder": false,
+      "type": "fellowship",
+      "title": "CEGA Fellowship, Fall 2027 / Spring 2028",
+      "organisation": "Center for Effective Global Action, UC Berkeley",
+      "officialUrl": "https://cega.berkeley.edu/wp-content/uploads/2026/11/CEGA-Fellowship-Program_-2027-RFA.pdf",
+      "deadline": {
+        "status": "fixed",
+        "date": "2027-01-17"
+      },
+      "eligibility": {
+        "levels": {
+          "status": "restricted",
+          "values": [
+            "master",
+            "phd"
+          ],
+          "sourceText": "Have at least a Master's degree, are currently enrolled in a PhD, or have completed a PhD (within 8 years) in economics, political science, statistics, epidemiology/public health, or another social science discipline."
+        },
+        "fields": {
+          "status": "restricted",
+          "values": [
+            "Economics",
+            "Political Science",
+            "Statistics",
+            "Epidemiology",
+            "Public Health"
+          ],
+          "sourceText": "Have at least a Master's degree, are currently enrolled in a PhD, or have completed a PhD (within 8 years) in economics, political science, statistics, epidemiology/public health, or another social science discipline."
+        },
+        "countries": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "skills": {
+          "status": "unknown",
+          "values": [],
+          "sourceText": null
+        },
+        "otherRequirements": [
+          "Be fluent in English (written and spoken), and a strong communicator.",
+          "Be from an East African or West African country and have completed at least up to secondary school education in an African institution.",
+          "Date check: the official page calls 17 January 2027 a Friday, but that date is a Sunday. Apply early and confirm the date."
+        ],
+        "allRequirementsRecorded": false
+      },
+      "applicationFee": "unknown",
+      "lastVerified": "2026-12-25"
+    }
+  ]
+}

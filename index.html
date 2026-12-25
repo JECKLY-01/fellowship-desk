@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Only our own scripts may run; the page may only call HTTPS APIs (or a model on your own computer). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="A demo list of fellowships, with an agent that runs on your own AI provider.">
+  <meta property="og:title" content="Fellowship Desk">
+  <meta property="og:description" content="A demo list of fellowships.">
+  <title>Fellowship Desk</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="agent-manifest" href="agent-manifest.json">
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#chat">Skip to chat</a>
+  <header class="masthead">
+    <p class="brand">Fellowship Desk (demo partner site)</p>
+    <h1>A short list of fellowships, checked against official pages.</h1>
+  </header>
+  <main class="layout">
+    <div class="main-column">
+      <section class="panel assistant" id="chat" aria-labelledby="chat-title">
+        <h2 id="chat-title">Ask the assistant</h2>
+        <p class="notice">Your messages, and the page data the assistant reads go to the AI provider you choose in AI model settings. That provider may charge you. A key you save stays in this browser until you delete it in those settings.</p>
+        <p id="assistant-status" role="status">Connecting the assistant. If this message stays, it could not load.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-panels">
+            <div data-ns-slot="chat"></div>
+            <div data-ns-slot="agents"></div>
+          </div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+
+    </div>
+    <div class="sidebar">
+      <section class="panel" aria-labelledby="list-title">
+        <h2 id="list-title">Open fellowships</h2>
+        <ul id="fellowships" class="shortlist"><li>Loading.</li></ul>
+      </section>
+      <aside class="safety">
+        <h2>Before you apply</h2>
+        <p>This is a student demo, not affiliated with these organisations. Check every rule and deadline on the official page, and be wary of application fees: they can be a scam.</p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
